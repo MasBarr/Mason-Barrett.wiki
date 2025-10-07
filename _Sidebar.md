@@ -1,1 +1,197 @@
-Test
+# 🧠 Kreed Lab Wiki — Quick Links
+[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)
+
+> Tip: Use `Ctrl/⌘ + F` to jump to a keyword (e.g., “GCaMP”, “Von Frey”, “FED3”).
+
+---
+
+## 🚀 Quick Jump
+| Section | Purpose |
+|---|---|
+| [📘 General Information](#-general-information) | Onboarding, software, posters, etc. |
+| [🧯 EHS & 🐭 DCM](#-ehs--dcm) | Waste pickup, Bio Box, DCM pharmacy, viral shipping, diet sheets |
+| [🧪 Experimental Protocols](#-experimental-protocols) | Surgeries, injections, Von Frey, glucose tolerance |
+| [💡 Photometry](#-photometry) | Acquisition (NPM/RWD) and analysis notebooks |
+| [🧠 In Vivo / Ex Vivo Ephys](#-in-vivo-ex-vivo-electrophysiology) | Arrays, NanoZ, recording, analysis |
+| [🧪 Pharmacology](#-pharmacology) | IP dosing, oxy self-administration |
+| [📦 Behavior Chambers](#-behavior-chambers) | FED boxes |
+| [🦾 Devices](#-devices) | Arduino, FED3, Sippers, Tumble Feeder, Social Door |
+| [📊 Data Analysis](#-data-analysis) | Power, Von Frey, FED3, BEAM |
+| [🎥 Imaging](#-imaging) | Miniscopes, Mightex |
+| [🧱 Misc Tools](#-miscellaneous-tools) | 3D printing, video overlays, blotting, CellxGene |
+
+---
+
+## 📘 General Information
+- [Onboarding Guide](https://github.com/KravitzLab/KreedLabWiki/wiki/Welcome-and-Onboarding)  
+- [Lab Manual](https://github.com/KravitzLab/KreedLabWiki/wiki/Lab-Protocols-Manuals)  
+- [Travel Guidelines](https://github.com/KravitzLab/KreedLabWiki/wiki/Travel)  
+- [Software Setup](https://github.com/KravitzLab/KreedLabWiki/wiki/Software)  
+- [Poster Printing](https://github.com/KravitzLab/KreedLabWiki/wiki/Posters)  
+- [Reviewing Papers](https://github.com/KravitzLab/KreedLabWiki/wiki/ReviewingPapers)  
+- [Making Figures](https://github.com/KravitzLab/KreedLabWiki/wiki/MakingFigures)
+
+---
+
+## 🧯 EHS & 🐭 DCM
+- [EHS Waste Pickup](https://ehsassist.wustl.edu/tutorial/waste/waste_pickup_request/index.html)  
+- [Bio Box Pickup](https://wustl.app.box.com/s/bb12hnwf4lvqad8w86wz5yvvv2wh4bo4)  
+- [DCM Pharmacy Directions](https://github.com/user-attachments/files/17756701/Directions.to.stockroom.docx)  
+- [Shipping Viral Vectors (Dry Ice)](https://github.com/user-attachments/files/17804193/How.to.ship.Viral.vector.in.dry.ice.docx)  
+
+**Diet nutritional information**
+- [Chow diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/7013-datasheet-0915.pdf)  
+- [FED3 grain pellets (Bioserv)](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/F0163.pdf)  
+- [High-fat diet](https://github.com/KravitzLab/KreedLabWiki/blob/main/Files/NutritionInfo/D12492.pdf)
+
+---
+
+## 🐭 Animal Policies
+- [Cage cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Cage_cards)  
+- [Surgery cards](https://github.com/KravitzLab/KreedLabWiki/wiki/Surgery_cards)  
+- [Mouse Transfer Procedure](https://github.com/KravitzLab/KreedLabWiki/wiki/Mouse-Transfer-from-Basement)  
+- [Cage Check (PDF)](https://github.com/KravitzLab/KreedLabWiki/files/12580250/Cage.check.2021.pdf)  
+- [IACUC Protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/IACUC_protocols)
+
+---
+
+## 🧪 Experimental Protocols
+
+### ✂️ Intracranial Surgical Protocols
+- [Making injection pipettes](https://github.com/KravitzLab/KreedLabWiki/wiki/InjectionPipettes)  
+- [Loading Nanoject](https://github.com/KravitzLab/KreedLabWiki/wiki/loading_nanoject)  
+- [Virus injections](https://github.com/KravitzLab/KreedLabWiki/wiki/viral_injections)  
+- [Array implant surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/Implanting-multisite-array)
+
+### ✂️ Other Surgical Protocols
+- [SNI surgery](https://github.com/KravitzLab/KreedLabWiki/wiki/SNI_surgery)  
+- [CFA paw injections](https://github.com/KravitzLab/KreedLabWiki/wiki/CFA_Paw)
+
+### 🍬 Glucose Tolerance Testing
+- [Intraperitoneal glucose tolerance test in mice](https://github.com/KravitzLab/KreedLabWiki/wiki/Intraperitoneal-glucose-tolerance-test-in-mice)
+
+### 🧠 Intracranial Injections
+- [ICV injections](https://github.com/KravitzLab/KreedLabWiki/wiki/ICV_Injections)
+
+### 🧵 Von Frey Testing
+- [Von Frey testing](https://github.com/KravitzLab/KreedLabWiki/wiki/VonFrey)
+
+### 🧬 Virus Injections
+- [Localizing injections with DiI](https://github.com/KravitzLab/KreedLabWiki/wiki/Localizing)  
+- [GCaMP8](https://github.com/KravitzLab/KreedLabWiki/wiki/GCaMP.md) • [ChR2 (H134R)](https://github.com/KravitzLab/KreedLabWiki/wiki/ChR2.md) • [GrabDA](https://github.com/KravitzLab/KreedLabWiki/wiki/GrabDA.md) • [dLight](https://github.com/KravitzLab/KreedLabWiki/wiki/dLight.md) • [Caspase](https://github.com/KravitzLab/KreedLabWiki/wiki/Caspase.md) • [mCherry/YFP controls](https://github.com/KravitzLab/KreedLabWiki/wiki/ControlViruses.md) • [retroCre](https://github.com/KravitzLab/KreedLabWiki/wiki/RetroCre.md)
+
+---
+
+## 💡 Photometry
+<details>
+<summary><strong>Acquisition</strong> (click to expand)</summary>
+
+- [Neurophotometrics](https://github.com/KravitzLab/KreedLabWiki/wiki/NPM-Acquisition)  
+- [RWD](https://github.com/KravitzLab/KreedLabWiki/wiki/RWD-Acquisition)
+</details>
+
+<details>
+<summary><strong>Analysis</strong> (click to expand)</summary>
+
+- [Signal Preprocessing (Notebook)](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_preprocessing.ipynb)  
+- [Behavioral Event Analysis (Notebook)](https://github.com/KravitzLab/KreedLabWiki/blob/main/PythonNotebooks/Photometry_behavioral_event_analysis.ipynb)  
+- [Transient kinetics (Wiki)](https://github.com/KravitzLab/KreedLabWiki/wiki/Photometry-kinetics)
+</details>
+
+---
+
+## 🧠 In Vivo / Ex Vivo Electrophysiology
+<details>
+<summary><strong>Ex Vivo</strong> (click to expand)</summary>
+
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/ex-vivo-ephys)  
+- [Current clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/current-clamp)  
+- [Voltage clamp](https://github.com/KravitzLab/KreedLabWiki/wiki/voltage-clamp)  
+- [Clampex protocols](https://github.com/KravitzLab/KreedLabWiki/wiki/clampex-protocols)  
+- [Solutions & recipes](https://github.com/KravitzLab/KreedLabWiki/wiki/patching-recipes)  
+- [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/patch-troubleshooting)  
+- [Post-patching IHC](https://github.com/KravitzLab/KreedLabWiki/wiki/VTA-Biocytin-protocol-adapted-from--Swietek-et-al)  
+- [PPR with ClampFit](https://github.com/KravitzLab/KreedLabWiki/wiki/PPR-Analysis-Using-ClampFit)
+</details>
+
+<details>
+<summary><strong>In Vivo</strong> (click to expand)</summary>
+
+- [Electrode array construction](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-array-for-multisite-recording)  
+- [Attach fibers to Inn NeuroPhys arrays](https://github.com/KravitzLab/KreedLabWiki/wiki/adding_cannulas)  
+- [NanoZ impedance testing](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_Impedance) • [Gold plating](https://github.com/KravitzLab/KreedLabWiki/wiki/NanoZ_GoldPlating)  
+- [Recording setup](https://github.com/KravitzLab/KreedLabWiki/wiki/In-vivo-ephyz-recording)  
+- [Data analysis](https://github.com/KravitzLab/KreedLabWiki/wiki/in-vivo-ephys-analysis)  
+- [Electrode lesions for histology](https://github.com/KravitzLab/KreedLabWiki/wiki/Making-lesions)
+</details>
+
+---
+
+## 🧪 Pharmacology
+- [IP injections](https://github.com/KravitzLab/KreedLabWiki/wiki/IPPharmacology)  
+- [Oxycodone self-administration](https://github.com/KravitzLab/KreedLabWiki/wiki/Oxycodone-Self%E2%80%90Administration-Protocol)
+
+---
+
+## 📦 Behavior Chambers
+- [FED Boxes](https://github.com/KravitzLab/KreedLabWiki/wiki/FED-Boxes)
+
+---
+
+## 🦾 Devices
+- **Arduino** — [IDE installation](https://github.com/KravitzLab/KreedLabWiki/wiki/ArduinoIDESetup)  
+- **FED3** — [Troubleshooting](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)  
+- **Sippers** — [OG device](https://github.com/KravitzLab/KreedLabWiki/wiki/OG-Sipper-Device) • [SipperViz](https://github.com/KravitzLab/KreedLabWiki/wiki/SipperViz) • [Mini (no electronics)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mini-Sipper) • [Long tube holder](https://github.com/KravitzLab/KreedLabWiki/wiki/Long-Sipper)  
+- **Tumble Feeder** — [How-to guide](https://github.com/KravitzLabDevices/TumbleFeeder/tree/main/How%20to%20Build)  
+- **Social Door** — [How-to guide](https://github.com/KravitzLab/Chen2025/tree/main)
+
+---
+
+## 📊 Data Analysis
+
+**Statistical power**
+- [Statistical Power](https://github.com/KravitzLab/KreedLabWiki/wiki/Statistical-Power)
+
+**Von Frey**
+- [Von Frey analysis (Colab)](https://colab.research.google.com/drive/1vlaetNtU9JnOM2yRfeT1rH2AbtVr8LJv?usp=sharing)
+
+<details>
+<summary><strong>FED3 — Analysis Notebooks</strong> (click to expand)</summary>
+
+- [Concatenate files](https://colab.research.google.com/drive/1eRII_wEdrmiWhNz3ZVsTJtocw-1v0BL0?usp=sharing)  
+- [FR1](https://colab.research.google.com/drive/1TLBx18xjqZ_bF0aGWeYMqrJIEcMU3WfV?usp=sharing) • [PR1](https://colab.research.google.com/drive/1NtKon8bBOnYOaMNvS-1GRqS8lqHsBNfv?usp=sharing) • [Bandit](https://colab.research.google.com/drive/1JKCoL8NKUp12XPLu2W7i11O0WLxl71fN?usp=sharing)  
+- Psygene: [PR1](https://colab.research.google.com/drive/1MSH1Bd_xfsJszou5o8u_puYWESh3CIwV?usp=sharing) • [FR1](https://colab.research.google.com/drive/1oXATq6zpCreGyX3VxoPgf-aIL0LddEif) • [Bandit](https://colab.research.google.com/drive/1a5U0WC5qds5kQ8FT7vh7BCt3WETuQFtg?usp=sharing) • [QC](https://colab.research.google.com/drive/1xldnhsyQ5sIT1peUMVM9Jc877M1Es1AY?usp=sharing)  
+- [Logistic Regression Classifier](https://colab.research.google.com/drive/1iFTkLa68AZZofLr1QtxgXwBdL6kqYoGs?usp=sharing)
+</details>
+
+**BEAM**
+- [BEAM analysis (Colab)](https://colab.research.google.com/drive/1phg6ukVw30ZQaUdoQpSOx_bcZrpMdJEK?usp=sharing)
+
+---
+
+## 🎥 Imaging
+
+**Miniscopes**
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes)  
+- [Protocol](https://github.com/KravitzLab/KreedLabWiki/wiki/miniscope-protocol)  
+- [Minian tips](https://github.com/KravitzLab/KreedLabWiki/wiki/Miniscopes#minian-pipeline-tips)
+
+**1P Imaging (Mightex OASIS)**
+- [Overview](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#overview)  
+- [Acquisition](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#acquisition)  
+- [Analysis (Minian CNMF)](https://github.com/KravitzLab/KreedLabWiki/wiki/Mightex#Analysis)
+
+---
+
+## 🧱 Miscellaneous Tools
+- [Stereotaxic cannula/fiber holders](https://github.com/KravitzLab/KreedLabWiki/wiki/StereotaxicHolders)  
+- [Bambu Studio (3D printing)](https://github.com/KravitzLab/KreedLabWiki/wiki/Bambu-Studio-tips)  
+- [Video: overlay digital pulses](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Digital)  
+- [Video: overlay analog trace](https://github.com/KravitzLab/KreedLabWiki/wiki/Video_Analog)  
+- [Biotinylation](https://github.com/KravitzLab/KreedLabWiki/wiki/Biotinylation)  
+- [Western blot](https://github.com/KravitzLab/KreedLabWiki/wiki/Western_Blot)  
+- [Analyzing CZ CELLxGENE data](https://github.com/KravitzLab/KreedLabWiki/wiki/CellxGene)
+
+---
+
+<p align="right"><a href="#-kreed-lab-wiki--quick-links">Back to top ↑</a></p>
