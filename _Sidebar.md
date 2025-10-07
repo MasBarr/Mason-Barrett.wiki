@@ -1,5 +1,5 @@
 # Kreed Lab Wiki — Quick Links
-[Home](https://github.com/KravitzLab/KreedLabWiki/wiki)
+# 🧠 [Home](https://github.com/KravitzLab/KreedLabWiki/wiki)
 
 ---
 
