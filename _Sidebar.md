@@ -1,8 +1,6 @@
 # Kreed Lab Wiki — Quick Links
 [Home](https://github.com/KravitzLab/KreedLabWiki/wiki)
 
-> Tip: Use `Ctrl/⌘+F` to jump to a keyword (e.g., “GCaMP”, “Von Frey”, “FED3”).
-
 ---
 
 ## General Information
